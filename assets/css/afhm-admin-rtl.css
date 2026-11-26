@@ -1,0 +1,23 @@
+/* Abdelhamed Funnel Health Monitor Arabic RTL Stylesheet */
+.afhm-app[dir="rtl"] {
+	font-family: "Cairo", "Tajawal", Tahoma, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+	text-align: right;
+}
+
+.afhm-app[dir="rtl"] .afhm-table th,
+.afhm-app[dir="rtl"] .afhm-table td {
+	text-align: right;
+}
+
+.afhm-app[dir="rtl"] .afhm-pipe-arrow {
+	transform: scaleX(-1);
+}
+
+.afhm-app[dir="rtl"] .afhm-toast-area {
+	right: auto;
+	left: 24px;
+}
+
+.afhm-app[dir="rtl"] .afhm-sticky-save {
+	justify-content: flex-start;
+}
